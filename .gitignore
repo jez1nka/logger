@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Debug symbols
+*.dSYM/
+
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Executables (macOS/Linux)
+logger
+logger.exe
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.swp
+*.swo
+*~
